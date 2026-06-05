@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Nasha Dhaniya</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#efe5dd;
+font-family:'Inter',sans-serif;
+color:#4d3d35;
+overflow-x:hidden;
+}
+
+.container{
+max-width:550px;
+margin:auto;
+padding:40px 25px;
+text-align:center;
+animation:fadeIn 2s ease;
+}
+
+.card{
+background:#f7f0ea;
+border-radius:30px;
+padding:20px;
+margin-bottom:40px;
+box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.photo{
+width:100%;
+border-radius:20px;
+overflow:hidden;
+}
+
+.photo img{
+width:100%;
+display:block;
+}
+
+h1{
+font-family:'Playfair Display',serif;
+font-size:64px;
+line-height:1.1;
+color:#4b372d;
+margin-bottom:25px;
+}
+
+.text{
+font-size:20px;
+line-height:1.9;
+margin-bottom:35px;
+}
+
+.song{
+background:white;
+padding:18px;
+border-radius:18px;
+font-size:18px;
+margin-bottom:35px;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.song a{
+color:#4b372d;
+text-decoration:none;
+font-weight:600;
+}
+
+.btn{
+background:#4b372d;
+color:white;
+padding:14px 28px;
+border:none;
+border-radius:50px;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.hidden{
+display:none;
+}
+
+.message-box{
+margin-top:25px;
+background:white;
+padding:25px;
+border-radius:20px;
+line-height:2;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+}
+
+.footer{
+margin-top:40px;
+font-size:14px;
+opacity:.7;
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+font-size:20px;
+animation:float 7s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120px);
+opacity:0;
+}
+}
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:600px){
+
+h1{
+font-size:52px;
+}
+
+.text{
+font-size:18px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="container">
+
+<div class="card">
+<div class="photo">
+<img src="Gambar-Nasha.jpg">
+</div>
+</div>
+
+<h1>
+Happy Birthday,<br>
+Nasha Dhaniya 🤍
+</h1>
+
+<div class="text">
+Thank you for existing and bringing warmth into every moment.
+
+May your smile always stay bright,
+your heart stay soft,
+and your days be filled with happiness.
+
+Today is all about you
+the most beautiful soul I know ✨
+</div>
+
+<div class="song">
+🎵 Lagu :
+<a href="https://www.youtube.com/results?search_query=Semua+Aku+Dirayakan" target="_blank">
+Semua Aku Dirayakan
+</a>
+</div>
+
+<button class="btn" onclick="showMessage()">
+Open Special Message 🤍
+</button>
+
+<div class="message-box hidden" id="message">
+
+Selamat Hari Jadi, sayangg 🤍
+
+Terima kasih kerana hadir dalam hidup ini dan menjadi insan yang begitu istimewa.
+
+Semoga segala impian yang disimpan menjadi kenyataan,
+segala urusan dipermudahkan,
+dan setiap langkahmu sentiasa ditemani kebahagiaan.
+
+Semoga senyumanmu sentiasa terukir,
+hatimu sentiasa tenang,
+dan hidupmu dipenuhi dengan perkara-perkara yang indah.
+
+You deserve all the happiness in the world.
+
+Happy Birthday, Nashaku. ✨🤍
+
+</div>
+
+<div class="footer">
+Made with love ✨
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+
+document.getElementById("message").classList.remove("hidden");
+
+for(let i=0;i<100;i++){
+
+let confetti=document.createElement("div");
+
+confetti.innerHTML="🤍";
+
+confetti.classList.add("heart");
+
+confetti.style.left=Math.random()*100+"vw";
+
+confetti.style.animationDuration=
+(Math.random()*4+3)+"s";
+
+document.getElementById("hearts")
+.appendChild(confetti);
+
+setTimeout(()=>{
+confetti.remove();
+},7000);
+}
+
+}
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.innerHTML="🤍";
+
+heart.classList.add("heart");
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.fontSize=
+(Math.random()*20+15)+"px";
+
+heart.style.animationDuration=
+(Math.random()*5+5)+"s";
+
+document.getElementById("hearts")
+.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},9000);
+
+},1000);
+
+</script>
+
+</body>
+</html>
